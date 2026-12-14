@@ -1,58 +1,29 @@
-# Hi, I'm Vimal Kumar K J
+# Vimal Kumar K J
 
-### Software Engineer | Backend, Distributed Systems & Full Stack Development
+**Software Engineer | Backend & Distributed Systems | Full Stack Engineering**
 
-I'm a Software Engineer with 2+ years of professional experience building enterprise backend systems, distributed workflows, secure APIs, and full-stack applications.
+I’m an Associate Developer at GEODIS and previously worked as an Associate Developer at Expeditors International. I have 2+ years of professional software engineering experience. My focus is backend engineering, including REST APIs, data modeling, asynchronous processing, and workflow orchestration. I also build full-stack applications with Angular and React.
 
-Currently working at GEODIS, with previous experience at Expeditors International.
-
-## Engineering Focus
-
-- Backend Engineering & Distributed Systems
-- Workflow Orchestration & Asynchronous Processing
-- REST API Development & System Reliability
-- Database Architecture & System Design
-- Full Stack Product Engineering
-- Applied AI & Machine Learning Integration
-
-## Technical Stack
-
-| Domain | Technologies |
-|---|---|
-| Languages | Python, TypeScript, JavaScript, SQL, C++ |
-| Backend | Node.js, NestJS, Express.js, Flask, FastAPI |
-| Distributed Systems | Celery, RabbitMQ, Redis |
-| Frontend | Angular, React, Tailwind CSS |
-| Databases | PostgreSQL, MongoDB, Oracle DB |
-| ORM | Prisma, SQLAlchemy |
-| Security | JWT, RBAC |
-| Tools | Git, CI/CD, Postman |
-
-## Selected Projects
+## Selected projects
 
 ### Personal Finance Manager
-A financial decision platform built with React, NestJS,
-TypeScript, PostgreSQL, and Prisma.
 
-Features a deterministic Spend Approval Engine that
-evaluates affordability, protected savings, salary cycles,
-and budget constraints.
+A React and NestJS application for tracking transactions, managing monthly budgets, and evaluating purchases. The deterministic Spend Approval Engine uses wallet balances, protected savings, emergency reserves, and category limits to recommend an action and explain its budget impact. The app stores decisions and supports follow-up through a wishlist or expense conversion. Built with TypeScript, PostgreSQL, and Prisma.
 
 ### Cardiac Digital Health & AI
-A research prototype integrating camera-based physiological
-signal processing, experimental ML inference, and signal
-quality validation into a mobile application.
 
-Source code is not publicly available.
+A mobile research prototype integrating remote photoplethysmography (rPPG) from camera video with experimental machine learning inference. The pipeline extracts physiological signal features, checks signal quality, and withholds outputs when validation checks indicate that the input is unreliable.
 
-## Currently Exploring
+## Technical stack
 
-- Scalable backend architecture
-- Distributed systems and reliability
-- Applied AI engineering
-- Data structures and algorithms
+- **Languages** · Python, TypeScript, JavaScript, SQL, C++
+- **Backend and APIs** · Node.js, NestJS, Express.js, Flask, FastAPI, REST, JWT, RBAC
+- **Asynchronous processing** · Celery, RabbitMQ, Redis, task scheduling and workflow orchestration
+- **Data** · PostgreSQL, MongoDB, Oracle DB, Prisma, SQLAlchemy
+- **Frontend and delivery** · Angular, React, Tailwind CSS, Angular Material, Git and CI/CD
 
-## Connect With Me
+## Engineering interests
 
-- [LinkedIn](https://www.linkedin.com/in/vimal-kumar-k-j-4bba611b6/)
-- [Portfolio](https://vimalkumarkj.netlify.app/)
+Reliable background workflows, API design, data modeling, and quality gates for applied ML inference.
+
+[LinkedIn](https://www.linkedin.com/in/vimal-kumar-k-j-4bba611b6/) · [Portfolio](https://vimalkumarkj.netlify.app/)
